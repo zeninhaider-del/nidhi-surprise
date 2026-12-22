@@ -1,0 +1,193 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For Nidhi ❤️</title>
+
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Georgia, serif;
+  background: linear-gradient(135deg,#ffe0ec,#fff5f8,#fbd0e2);
+  color: #a52c60;
+  text-align: center;
+  min-height: 100vh;
+  overflow-x: hidden;
+}
+
+header {
+  padding: 65px 20px 40px;
+}
+
+h1 {
+  font-size: 38px;
+  margin-bottom: 15px;
+}
+
+p {
+  line-height: 1.8;
+  font-size: 17px;
+}
+
+button {
+  background: #e982ad;
+  color: white;
+  border: none;
+  padding: 14px 25px;
+  border-radius: 30px;
+  font-size: 16px;
+  margin: 25px 0;
+  cursor: pointer;
+}
+
+section {
+  padding: 35px 20px;
+}
+
+.card {
+  background: rgba(255,255,255,.75);
+  padding: 25px;
+  border-radius: 25px;
+  margin: 20px auto;
+  max-width: 420px;
+  box-shadow: 0 5px 20px #e9b4ca;
+}
+
+h2 {
+  margin-bottom: 15px;
+}
+
+#surprise {
+  display: none;
+}
+
+.heart {
+  font-size: 35px;
+  animation: beat 1s infinite;
+}
+
+@keyframes beat {
+  50% { transform: scale(1.2); }
+}
+
+footer {
+  padding: 30px;
+}
+
+.float {
+  position: fixed;
+  bottom: -30px;
+  animation: rise 6s linear infinite;
+  pointer-events: none;
+}
+
+@keyframes rise {
+  to {
+    transform: translateY(-110vh);
+    opacity: 0;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="heart">💗</div>
+  <h1>Hey, Jaanuuu! 🌷</h1>
+  <p>I made this little world<br>just for you, Nidhi.</p>
+
+  <button onclick="openSurprise()">
+    A little surprise for you 💌
+  </button>
+</header>
+
+<div id="surprise">
+
+<section>
+  <div class="card">
+    <h2>A little reminder ❤️</h2>
+    <p>
+      Even on your difficult days,
+      I hope you never forget how special
+      you are.
+    </p>
+  </div>
+</section>
+
+<section>
+  <div class="card">
+    <h2>Our little memories 📸</h2>
+    <p>
+      Every little moment with you
+      deserves a special place.
+    </p>
+    <p>More memories coming soon... 🌸</p>
+  </div>
+</section>
+
+<section>
+  <div class="card">
+    <h2>A letter for you 💌</h2>
+    <p>
+      hey jaannuu i know you are not feeling 
+      well but just know that ki you make my
+      ordinary days like something worth remembering 
+      ,you have magin in you which makes me happy
+      just by being in it.
+      Mai tumhe jhel nhi rha bs tere har version
+      kl pyaar krna chahta hu and i am trying my best
+      to choti moti chizo se mera snorelaxx kbse pareshaan
+      hone laga,i love your chaotic version jb tu crqazyyyy
+      ho jati hai 
+      i loooovvvveeeee yooouuuu nidhiiiiii(
+    </p>
+    <p>
+      And I hope I get to be a part
+      of many of your happy moments.
+    </p>
+    <div class="heart">❤️</div>
+    <p>Always cheering for you.</p>
+  </div>
+</section>
+
+</div>
+
+<footer>
+  Made with love, just for Nidhi 🌷
+</footer>
+
+<script>
+function openSurprise() {
+  document.getElementById("surprise").style.display = "block";
+  document.getElementById("surprise").scrollIntoView({
+    behavior: "smooth"
+  });
+}
+
+function createHeart() {
+  const heart = document.createElement("div");
+  heart.className = "float";
+  heart.innerHTML = "💗";
+  heart.style.left = Math.random() * 100 + "vw";
+  heart.style.fontSize = "20px";
+  document.body.appendChild(heart);
+
+  setTimeout(() => heart.remove(), 6000);
+}
+
+setInterval(createHeart, 900);
+</script>
+
+</body>
+</html>
+
+
+  
